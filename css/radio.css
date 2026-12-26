@@ -35,7 +35,7 @@
 
 @media (max-width: 860px) {
   .radio { --u: .74px; }
-  .radio[data-corner^="t"] { top: 108px; } .radio[data-corner^="b"] { bottom: 92px; }
+  .radio[data-corner^="t"] { top: 108px; } .radio[data-corner^="b"] { bottom: 116px; }
   .radio[data-corner$="l"] { left: 10px; } .radio[data-corner$="r"] { right: 10px; }
   .reading .radio { --u: .4px; width: 44px; height: 44px; inset: 52px 8px auto auto; }
 }

@@ -42,7 +42,7 @@ export const whenLocked = () => {};
 
 export async function api(method, path, body) {
   const [name, query] = path.split('?'), [kind, key] = name.split('/'), route = `${method} ${name}`, id = Number(key);
-  if (route === 'GET me') return { state: 'open', name: '', note: 'This is a demo: what you add is saved only in this browser.' };
+  if (route === 'GET me') return { state: 'open', name: '', note: 'Demo: saved only in this browser.' };
   if (route === 'GET music') return { songs: SONGS };
   if (route === 'GET years') return { years: [...data.years] };
   if (route === 'POST years') {
