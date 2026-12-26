@@ -1,0 +1,55 @@
+/* To add a theme: copy this block, rename "denim", change the colours.
+   Then set data-theme on <html>. Every colour in the room and the book comes from here. */
+:root,
+:root[data-theme="denim"] {
+  --ink: #1e2740;
+  --wall: #4a7fa5;
+  --wall-stripe: #447799;
+  --wall-low: #35607f;
+  --floor: #a8683f;
+  --floor-line: #8b5231;
+  --wood: #c98a50;
+  --wood-dark: #8f5631;
+  --wood-deep: #5b3524;
+  --lamp: #ffd27a;
+  --red: #e4573d;
+  --yellow: #f5b83d;
+  --green: #5fa777;
+  --teal: #3f8f92;
+  --cloth: #dfe9ee;
+  --blush: #f08a6c;
+  --hall: #2d4a63;
+  --hall-floor: #6f4430;
+  --night: #131a38;
+  --skin: #c98d5e; /* your own choice in Decorate replaces this */
+
+  /* filler books stay dusty so the diaries stand out */
+  --book-1: #5f7f93;
+  --book-2: #7d8f73;
+  --book-3: #8c6f62;
+  --book-4: #a59a80;
+  --book-5: #556478;
+  --book-6: #94797c;
+  --book-text: #f6f0df;
+
+  --paper: #fdfaf0;
+  --paper-edge: #e6dfca;
+  --rule: #cfe0ea;
+  --margin: #eba59a;
+  --pen: #24365f;
+  --pen-soft: #5a6684;
+  --marker: #ffe27a;
+
+  --sticky-yellow: #ffe88a;
+  --sticky-blue: #b5e0f5;
+  --sticky-green: #c5e8b7;
+  --sticky-pink: #ffc9c4;
+  --q1: #6fb1d6;
+  --q2: #7fbf7f;
+  --q3: #f5b83d;
+  --q4: #e8765c;
+}
+/* the sky outside the window */
+:root { --sky-a: #8fd0ee; --sky-b: #d9f1f7; --sun: #ffe07a; --stars: 0; }
+:root[data-sky="dusk"] { --sky-a: #5a5f9e; --sky-b: #f6a877; --sun: #ffd08a; --stars: .3; }
+:root[data-sky="night"] { --sky-a: #17204a; --sky-b: #35488a; --sun: #f7efcf; --stars: 1; }
